@@ -1,5 +1,3 @@
-# Transformations
-
 Percentage p%
 p% chance of transforming the initial constraints. That leaves us with a 100%-p% chance of leaving a constraint unchanged.
 That happens regardless of the transformation mode (stronger or weaker)
